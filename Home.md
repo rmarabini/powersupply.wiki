@@ -3,7 +3,7 @@
 ## List of parts
 
 ## List of STL
-* [Front panel.stl](https://content.instructables.com/FT2/KJUS/LTWYGYAG/FT2KJUSLTWYGYAG.stl)
+* [Front panel.stl](https://content.instructables.com/FT2/KJUS/LTWYGYAG/FT2KJUSLTWYGYAG.stl) Done
 * [Back panel.stl](https://content.instructables.com/FD1/AQC3/LTWYGYAH/FD1AQC3LTWYGYAH.stl)
 * [Front frame.stl](https://content.instructables.com/F4J/919T/LTWYGYAR/F4J919TLTWYGYAR.stl)
 * [Back frame.stl](https://content.instructables.com/FG3/QUA0/LTWYGYAY/FG3QUA0LTWYGYAY.stl)
